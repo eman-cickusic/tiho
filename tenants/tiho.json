@@ -1,0 +1,8 @@
+{
+  "id": "tiho",
+  "door": "kamilica",
+  "country": "bih",
+  "api": "same",
+  "sms": false,
+  "partners": ["https://partner.example"]
+}
